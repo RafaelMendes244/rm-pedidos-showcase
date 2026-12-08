@@ -1,15 +1,9 @@
 # RM Pedidos
 
-Sistema de pedidos e delivery para restaurantes, desenvolvido pela **RM SOFT** e em produção com cliente pagante.
+Sistema de pedidos e delivery que fiz para restaurante, dentro da RM SOFT. Já tem cliente usando em produção, então esse aqui não é projeto de estudo.
 
-## O que resolve
+A ideia é simples: o pedido chega organizado no sistema, em vez de ficar perdido em conversa de WhatsApp.
 
-Organiza os pedidos do restaurante em um sistema próprio, sem depender só de conversa solta no WhatsApp.
+Site: https://rmpedidos.online
 
-## Status
-
-- Em produção
-- Teste grátis de 14 dias
-- Site: https://rmpedidos.online
-
-> Repositório de vitrine. O código-fonte é privado por ser produto comercial da RM SOFT.
+O código fica privado porque é produto que eu vendo. Este repositório é só a vitrine dele.
